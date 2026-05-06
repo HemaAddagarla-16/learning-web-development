@@ -1,0 +1,31 @@
+h1{
+    color:red;
+}
+.buch1{
+    border:3px solid black;
+    padding:20px;
+     width: 60%;
+
+     text-algin:justify;
+
+     color:white;
+     background-color:blue;
+
+     background-image:url(https://png.pngtree.com/thumb_back/fh260/background/20250224/pngtree-new-picsart-editing-background-download-image_16999631.jpg);
+
+     background-size:cover;
+
+     background-repeat:no-repeat;
+
+}
+table,
+th,
+td{
+    border:1px solid black;
+    border-collapse: collapse;
+    padding:10px;
+}
+
+table th {
+    background-color:lightgray;
+}

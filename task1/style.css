@@ -1,0 +1,40 @@
+
+
+.navibar{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.navibar a{
+    text-decoration: none;
+    padding: 10px 20px;
+    margin:0 10px;
+    border: 1px solid black;
+
+    background:green;
+    color:white;
+
+    transition: .3s;
+}
+
+.navibar a:hover{
+    background:white;
+    color:green;
+}
+
+.hero{
+    background-image:url(https://www.w3schools.com/w3images/architect.jpg);
+    background-size:cover;
+    background-position:center;
+    height:600px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.navibar h1{
+      color:palevioletred;
+      font-size: 15px;
+      font-style:normal;
+}

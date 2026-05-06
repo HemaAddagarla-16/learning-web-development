@@ -1,0 +1,29 @@
+.color_red{
+    color:red;
+}
+
+.color_blue{
+    color:blue;
+}
+
+.img1{
+    width:200px;
+    height:250px;
+}
+
+p{
+    border-style: dashed;
+    border-width: 5px;
+    border-color:grey;
+    padding:20px;
+
+    margin:50px;
+
+    text-algin: left;
+    text-algin: center;
+    text-align: right;
+    text-algin:justify;
+
+    width: 60%;
+
+}
